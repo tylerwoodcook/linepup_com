@@ -8,6 +8,8 @@
   --gray-x-light: #f0f0f0;
   --white: #ffffff;
 
+  --card-back-gradient: linear-gradient(135deg, #432B85 0%, #f5516f 50%, #FF9E43 100%);
+
   /* Dynamic variables - change with theme switch */
   --text-color: var(--gray-dark);
   --squiggle-color: var(--gray-x-light);
@@ -62,7 +64,9 @@ body {
   color: var(--text-color);
 }
 
+/* -------------------------- */
 /* ------- TYPOGRAPHY ------- */
+/* -------------------------- */
 
 h1,
 .h1,
@@ -210,7 +214,9 @@ hr {
   }
 }
 
+/* ------------------------------------- */
 /* ------- HEADER & PAGE CONTENT ------- */
+/* ------------------------------------- */
 
 div.page-content {
   display: flex;
@@ -393,7 +399,10 @@ div.section {
   }
 }
 
+/* ---------------------- */
 /* ------- FOOTER ------- */
+/* ---------------------- */
+
 #global-footer {
   display: flex;
   flex-direction: row;
@@ -413,7 +422,10 @@ div.section {
   color: var(--brand-red);
 }
 
+/* ----------------------- */
 /* ------- UTILITY ------- */
+/* ----------------------- */
+
 .mb-0 {
   margin-bottom: 0;
 }
@@ -477,7 +489,10 @@ div.section {
   gap: 12px;
 }
 
-/* ------- SVGs ------- */
+/* ------------------------------- */
+/* ------- BACKGROUND SVGs ------- */
+/* ------------------------------- */
+
 svg.squiggle-background {
   z-index: 1;
   opacity: 0.35;
@@ -487,7 +502,10 @@ svg.squiggle-background path {
   stroke: var(--squiggle-color);
 }
 
+/* ------------------------- */
 /* ------- HOME PAGE ------- */
+/* ------------------------- */
+
 #home-page-content {
   width: 100%;
   padding: 40px 0;
@@ -559,7 +577,9 @@ svg.squiggle-background path {
   }
 }
 
-/* ------ MUSIC PAGE ------- */
+/* -------------------------------------- */
+/* ------ MUSIC PAGE (DEPRICATED) ------- */
+/* -------------------------------------- */
 
 .music-background {
   position: absolute;
@@ -676,7 +696,9 @@ audio::-webkit-media-controls-return-to-realtime-button
 audio::-webkit-media-controls-toggle-closed-captions-button 
 */
 
-/* ------ WEB PROJECTS PAGE ------- */
+/* --------------------------------------------- */
+/* ------ WEB PROJECTS PAGE (DEPRICATED) ------- */
+/* --------------------------------------------- */
 
 .projects-background {
   position: absolute;
@@ -753,4 +775,69 @@ svg#squiggle-underline path {
   width: 100%;
   border-radius: 7px;
   transition: all 0.2s;
+}
+
+/* ---------------------------- */
+/* ------ BLOCK - CARDS ------- */
+/* ---------------------------- */
+
+#block-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 64px 0;
+}
+
+#block-cards .card {
+  background-color: var(--ui-color-2);
+  border-radius: 16px;
+  background: var(--card-back-gradient);
+  background-position: 50% 50%;
+  box-shadow: var(--post-container-shadow);
+  min-height: 400px;
+}
+
+#block-cards .card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+#block-cards .card-tag {
+  background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent);
+  padding: 8px 16px;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+#block-cards .card-tag p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.2px;
+}
+
+#block-cards .card-heading {
+  padding: 0 24px;
+}
+
+#block-cards .card-heading h2 {
+  color: #fff;
+  margin: 0;
+}
+
+#block-cards .card-body {
+  background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+#block-cards .card-body ul li {
+  font-size: 16px;
+  margin: 0 0 8px 0;
 }
