@@ -8,6 +8,8 @@
   --gray-x-light: #f0f0f0;
   --white: #ffffff;
 
+  --card-back-gradient: linear-gradient(135deg, #432B85 0%, #f5516f 50%, #FF9E43 100%);
+
   /* Dynamic variables - change with theme switch */
   --text-color: var(--gray-dark);
   --squiggle-color: var(--gray-x-light);
@@ -37,6 +39,7 @@ body {
   --text-color: var(--gray-dark);
   --squiggle-color: var(--gray-x-light);
   --post-container-shadow: 0 0 16px 0 rgba(00, 00, 00, 0.3);
+  --card-back-gradient: linear-gradient(135deg, #432B85 0%, #f5516f 50%, #FF9E43 100%);
 
   --ui-color-1: var(--white);
   --ui-color-2: var(--gray-x-light);
@@ -51,7 +54,8 @@ body {
   /* dynamic variables */
   --text-color: var(--white);
   --squiggle-color: var(--gray-med);
-  --post-container-shadow: 0 0 34px 0 rgba(00, 00, 00, 0.1);
+  --post-container-shadow: 0 0 40 px 0 rgba(255, 255, 255, 0.1);
+  --card-back-gradient: linear-gradient(135deg, #b3621a 0%, #9e243c 50%, #24164a 100%);
 
   --ui-color-1: var(--gray-dark);
   --ui-color-2: var(--gray-med);
@@ -62,7 +66,9 @@ body {
   color: var(--text-color);
 }
 
+/* -------------------------- */
 /* ------- TYPOGRAPHY ------- */
+/* -------------------------- */
 
 h1,
 .h1,
@@ -210,7 +216,9 @@ hr {
   }
 }
 
+/* ------------------------------------- */
 /* ------- HEADER & PAGE CONTENT ------- */
+/* ------------------------------------- */
 
 div.page-content {
   display: flex;
@@ -393,7 +401,10 @@ div.section {
   }
 }
 
+/* ---------------------- */
 /* ------- FOOTER ------- */
+/* ---------------------- */
+
 #global-footer {
   display: flex;
   flex-direction: row;
@@ -413,37 +424,78 @@ div.section {
   color: var(--brand-red);
 }
 
+/* ----------------------- */
 /* ------- UTILITY ------- */
+/* ----------------------- */
+
 .mb-0 {
   margin-bottom: 0;
+}
+.mt-0 {
+  margin-top: 0;
 }
 
 .mb-8 {
   margin-bottom: 8px;
 }
+.mt-8 {
+  margin-top: 8px;
+}
 
 .mb-16 {
   margin-bottom: 16px;
+}
+.mt-16 {
+  margin-top: 16px;
 }
 
 .mb-32 {
   margin-bottom: 32px;
 }
+.mt-32 {
+  margin-top: 32px;
+}
 
 .mb-40 {
   margin-bottom: 40px;
+}
+.mt-40 {
+  margin-top: 40px;
 }
 
 .mb-48 {
   margin-bottom: 48px;
 }
+.mt-48 {
+  margin-top: 48px;
+}
 
 .mb-56 {
   margin-bottom: 56px;
 }
+.mt-56 {
+  margin-top: 56px;
+}
 
 .mb-64 {
   margin-bottom: 64px;
+}
+.mt-64 {
+  margin-top: 64px;
+}
+
+.mb-72 {
+  margin-bottom: 72px;
+}
+.mt-72 {
+  margin-top: 72px;
+}
+
+.mb-80 {
+  margin-bottom: 80px;
+}
+.mt-80 {
+  margin-top: 80px;
 }
 
 .skill-container {
@@ -477,7 +529,10 @@ div.section {
   gap: 12px;
 }
 
-/* ------- SVGs ------- */
+/* ------------------------------- */
+/* ------- BACKGROUND SVGs ------- */
+/* ------------------------------- */
+
 svg.squiggle-background {
   z-index: 1;
   opacity: 0.35;
@@ -487,7 +542,10 @@ svg.squiggle-background path {
   stroke: var(--squiggle-color);
 }
 
+/* ------------------------- */
 /* ------- HOME PAGE ------- */
+/* ------------------------- */
+
 #home-page-content {
   width: 100%;
   padding: 40px 0;
@@ -559,7 +617,9 @@ svg.squiggle-background path {
   }
 }
 
-/* ------ MUSIC PAGE ------- */
+/* -------------------------------------- */
+/* ------ MUSIC PAGE (DEPRICATED) ------- */
+/* -------------------------------------- */
 
 .music-background {
   position: absolute;
@@ -676,7 +736,9 @@ audio::-webkit-media-controls-return-to-realtime-button
 audio::-webkit-media-controls-toggle-closed-captions-button 
 */
 
-/* ------ WEB PROJECTS PAGE ------- */
+/* --------------------------------------------- */
+/* ------ WEB PROJECTS PAGE (DEPRICATED) ------- */
+/* --------------------------------------------- */
 
 .projects-background {
   position: absolute;
@@ -753,4 +815,75 @@ svg#squiggle-underline path {
   width: 100%;
   border-radius: 7px;
   transition: all 0.2s;
+}
+
+/* ---------------------------- */
+/* ------ BLOCK - CARDS ------- */
+/* ---------------------------- */
+
+#block-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+}
+
+#block-cards .card {
+  background-color: var(--ui-color-2);
+  border-radius: 16px;
+  background: var(--card-back-gradient);
+  background-position: 50% 50%;
+  box-shadow: var(--post-container-shadow);
+  min-height: 400px;
+}
+
+#block-cards .card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+#block-cards .card-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+#block-cards .card-tag {
+  background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent);
+  padding: 8px 16px;
+  border-radius: 8px;
+  width: fit-content;
+  height: fit-content;
+}
+
+#block-cards .card-tag p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.2px;
+}
+
+#block-cards .card-heading {
+  padding: 0 24px;
+}
+
+#block-cards .card-heading h3 {
+  color: #fff;
+  margin: 0;
+}
+
+#block-cards .card-body {
+  background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+#block-cards .card-body ul li {
+  font-size: 16px;
+  margin: 0 0 8px 0;
 }
