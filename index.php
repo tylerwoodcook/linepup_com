@@ -30,28 +30,58 @@ include('header.php');
       </g>
     </svg>
 
-    <p>My name's Tyler. Welcome! I'm a web developer from the East Coast of USA with over five years of professional experience. I love creating aesthetic and efficient UI/UX for websites and applications. I thrive on creativity and I love to learn new things.</p>
-    <p>When I’m not working, I like to stay busy playing with my two french bulldogs (Leia and Keira), playing hockey, recording music, or doing other creative things.</p>
+    <p style="text-align: center;">My name's Tyler. Welcome! I'm a web developer from the East Coast of USA with over five years of professional experience. I love creating aesthetic and efficient UI/UX for websites and applications. I thrive on creativity and I love to learn new things.</p>
   </div>
 
-  <div class="section">
+  <div class="section mt-64">
+    <h2>My Work</h2>
+
     <div id="block-cards">
 
       <div class="card">
         <div class="card-inner">
-          <div class="card-tag">
-            <p>ARCHITECTURE & SCALE</p>
+
+          <div class="card-top">
+            <div class="card-img">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <!-- Outer frame -->
+                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
+
+                <!-- Top Hero / Header Block -->
+                <rect x="34" y="34" width="232" height="44" rx="8" fill="#fff" fill-opacity="0.12" />
+                <line x1="50" y1="56" x2="145" y2="56" stroke-opacity="0.6" />
+                <line x1="160" y1="56" x2="210" y2="56" stroke-opacity="0.3" />
+                <circle cx="244" cy="56" r="5" fill="currentColor" stroke="none" />
+
+                <!-- Left Content Block -->
+                <rect x="34" y="94" width="70" height="72" rx="8" fill="#fff" fill-opacity="0.06" />
+                <line x1="48" y1="118" x2="88" y2="118" stroke-opacity="0.5" />
+                <line x1="48" y1="132" x2="76" y2="132" stroke-opacity="0.5" />
+                <line x1="48" y1="146" x2="66" y2="146" stroke-opacity="0.35" />
+
+                <!-- Center Content Block -->
+                <rect x="115" y="94" width="70" height="72" rx="8" fill="#fff" fill-opacity="0.06" />
+                <rect x="129" y="108" width="42" height="22" rx="4" fill="#fff" fill-opacity="0.1" stroke="none" />
+                <line x1="129" y1="144" x2="165" y2="144" stroke-opacity="0.5" />
+
+                <!-- Right Dashed "Add Reusable Block" Slot -->
+                <rect x="196" y="94" width="70" height="72" rx="8" stroke-dasharray="6 6" stroke-opacity="0.8" />
+                <line x1="231" y1="119" x2="231" y2="141" />
+                <line x1="220" y1="130" x2="242" y2="130" />
+              </svg>
+            </div>
+            <div class="card-tag">
+              <p>ARCHITECTURE & SCALE</p>
+            </div>
           </div>
-          <div class="card-img">
-            <img src="">
-          </div>
+
           <div class="card-heading">
-            <h2>Custom ACF Block System & Enterprise Site Refreshes</h2>
+            <h3 class="h2">Custom ACF Block System & Enterprise Site Refreshes</h3>
           </div>
           <div class="card-body">
             <h3>Overview</h3>
             <p>Built and maintained a custom enterprise WordPress theme for business.udemy.com (9.1M annual page views), giving non-technical marketing teams flexible page-building power without sacrificing code quality or visual consistency.</p>
-            <h3>Highlights</h3>
+            <h4 class="h3">Highlights</h4>
             <ul>
               <li><strong>20+ custom ACF/PHP blocks</strong> built from scratch</li>
               <li><strong>Dozens of reusable modules</strong> created within the WordPress page editor</li>
