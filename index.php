@@ -36,8 +36,14 @@ include('header.php');
   <div class="section mt-64">
     <h2>My Work</h2>
 
-    <div id="block-cards">
 
+
+
+
+
+<div id="block-cards">
+
+      <!-- Card 1: Architecture & Scale -->
       <div class="card">
         <div class="card-inner">
 
@@ -51,7 +57,7 @@ include('header.php');
                 <rect x="34" y="34" width="232" height="44" rx="8" fill="#fff" fill-opacity="0.12" />
                 <line x1="50" y1="56" x2="145" y2="56" stroke-opacity="0.6" />
                 <line x1="160" y1="56" x2="210" y2="56" stroke-opacity="0.3" />
-                <circle cx="244" cy="56" r="5" fill="currentColor" stroke="none" />
+                <circle cx="244" cy="56" r="5" fill="#fff" stroke="none" />
 
                 <!-- Left Content Block -->
                 <rect x="34" y="94" width="70" height="72" rx="8" fill="#fff" fill-opacity="0.06" />
@@ -71,12 +77,12 @@ include('header.php');
               </svg>
             </div>
             <div class="card-tag">
-              <p>ARCHITECTURE & SCALE</p>
+              <p>ARCHITECTURE &amp; SCALE</p>
             </div>
           </div>
 
           <div class="card-heading">
-            <h3 class="h2">Custom ACF Block System & Enterprise Site Refreshes</h3>
+            <h3 class="h2">Custom ACF Block System &amp; Enterprise Site Refreshes</h3>
           </div>
           <div class="card-body">
             <h3>Overview</h3>
@@ -91,7 +97,162 @@ include('header.php');
         </div>
       </div>
 
+      <!-- Card 2: Cost Reduction & Automation -->
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="card-top">
+            <div class="card-img">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <!-- Outer frame -->
+                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
+
+                <!-- Promo Bar Banner at top -->
+                <rect x="34" y="34" width="232" height="32" rx="8" fill="#fff" fill-opacity="0.16" />
+                <line x1="50" y1="50" x2="185" y2="50" stroke-opacity="0.7" />
+                <!-- Dismiss X icon -->
+                <line x1="242" y1="45" x2="252" y2="55" stroke-opacity="0.8" />
+                <line x1="252" y1="45" x2="242" y2="55" stroke-opacity="0.8" />
+
+                <!-- Automated Event Lifecycle / Cron Circle (Left) -->
+                <circle cx="96" cy="126" r="34" fill="#fff" fill-opacity="0.06" stroke-opacity="0.4" />
+                <path d="M96 106 L96 126 L110 134" stroke-opacity="0.85" />
+                <path d="M122 100 L128 106 L120 110" stroke-opacity="0.85" />
+
+                <!-- Status Pills / Taxonomy Nodes (Right) -->
+                <rect x="154" y="96" width="112" height="24" rx="12" fill="#fff" fill-opacity="0.12" />
+                <circle cx="170" cy="108" r="4" fill="#fff" stroke="none" />
+                <line x1="182" y1="108" x2="244" y2="108" stroke-opacity="0.6" />
+
+                <rect x="154" y="132" width="112" height="24" rx="12" stroke-dasharray="5 5" stroke-opacity="0.7" />
+                <circle cx="170" cy="144" r="4" stroke-opacity="0.7" />
+                <line x1="182" y1="144" x2="236" y2="144" stroke-opacity="0.45" />
+              </svg>
+            </div>
+            <div class="card-tag">
+              <p>COST REDUCTION &amp; AUTOMATION</p>
+            </div>
+          </div>
+
+          <div class="card-heading">
+            <h3 class="h2">In-House Tooling &amp; Workflow Automation</h3>
+          </div>
+          <div class="card-body">
+            <h3>Overview</h3>
+            <p>Replaced recurring third-party SaaS costs and manual publishing tasks with custom WordPress tooling, giving internal teams granular control while eliminating busywork.</p>
+            <h4 class="h3">Highlights</h4>
+            <ul>
+              <li><strong>Custom Promo Bar system</strong> (CPT, ACF &amp; cookies) that retired HelloBar</li>
+              <li><strong>115+ campaign launches</strong> powered by in-house announcement tooling</li>
+              <li><strong>Automated event lifecycle</strong> via custom taxonomy and scheduled cron job</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Migration & Global Scale -->
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="card-top">
+            <div class="card-img">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <!-- Outer frame -->
+                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
+
+                <!-- Stylized Globe / Localization Node (Left) -->
+                <circle cx="96" cy="100" r="42" fill="#fff" fill-opacity="0.08" />
+                <ellipse cx="96" cy="100" rx="18" ry="42" stroke-opacity="0.6" />
+                <line x1="54" y1="100" x2="138" y2="100" stroke-opacity="0.5" />
+                <line x1="62" y1="78" x2="130" y2="78" stroke-opacity="0.35" />
+                <line x1="62" y1="122" x2="130" y2="122" stroke-opacity="0.35" />
+
+                <!-- Migration Flow Arrow -->
+                <line x1="150" y1="100" x2="180" y2="100" stroke-dasharray="4 4" stroke-opacity="0.8" />
+                <polyline points="172 92 180 100 172 108" stroke-opacity="0.9" />
+
+                <!-- Localized / Migrated Site Cards (Right) -->
+                <rect x="194" y="48" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.14" />
+                <line x1="208" y1="62" x2="250" y2="62" stroke-opacity="0.65" />
+
+                <rect x="194" y="86" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.09" />
+                <line x1="208" y1="100" x2="244" y2="100" stroke-opacity="0.55" />
+
+                <rect x="194" y="124" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.05" />
+                <line x1="208" y1="138" x2="238" y2="138" stroke-opacity="0.4" />
+              </svg>
+            </div>
+            <div class="card-tag">
+              <p>MIGRATION &amp; GLOBAL SCALE</p>
+            </div>
+          </div>
+
+          <div class="card-heading">
+            <h3 class="h2">M&amp;A Platform Migration &amp; Global Localization</h3>
+          </div>
+          <div class="card-body">
+            <h3>Overview</h3>
+            <p>Consolidated an acquired company's web ecosystem into the main WordPress platform and scaled multi-language UX internationally as one half of a two-person core team.</p>
+            <h4 class="h3">Highlights</h4>
+            <ul>
+              <li><strong>Legacy site migration</strong> with custom post types and SEO-preserving redirects</li>
+              <li><strong>7+ WPML languages</strong> with locale-aware dates and custom switcher UX</li>
+              <li><strong>417 PRs &amp; 1,761 tasks</strong> shipped across two corporate mergers</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Performance, SEO & Technical Craft -->
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="card-top">
+            <div class="card-img">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <!-- Outer frame -->
+                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
+
+                <!-- Speed / Lighthouse Gauge Arc (Left) -->
+                <path d="M58 134 A46 46 0 1 1 138 134" stroke-opacity="0.3" />
+                <path d="M58 134 A46 46 0 0 1 128 84" stroke-opacity="0.9" />
+                <line x1="98" y1="126" x2="122" y2="96" stroke-opacity="0.95" />
+                <circle cx="98" cy="126" r="5" fill="#fff" stroke="none" />
+
+                <!-- Code / Technical Craft Lines (Right) -->
+                <rect x="168" y="48" width="96" height="104" rx="10" fill="#fff" fill-opacity="0.06" />
+                <polyline points="190 82 180 94 190 106" stroke-opacity="0.85" />
+                <polyline points="204 82 214 94 204 106" stroke-opacity="0.85" />
+                <line x1="226" y1="94" x2="248" y2="94" stroke-opacity="0.55" />
+                <line x1="184" y1="124" x2="244" y2="124" stroke-opacity="0.4" />
+                <line x1="184" y1="136" x2="226" y2="136" stroke-opacity="0.3" />
+              </svg>
+            </div>
+            <div class="card-tag">
+              <p>PERFORMANCE &amp; CRAFT</p>
+            </div>
+          </div>
+
+          <div class="card-heading">
+            <h3 class="h2">Performance, Technical SEO &amp; Conversion UX</h3>
+          </div>
+          <div class="card-body">
+            <h3>Overview</h3>
+            <p>Kept high-intent pages fast, accessible, and conversion-ready through Lighthouse remediation, marketing-tech integrations, and deep front-end debugging across the stack.</p>
+            <h4 class="h3">Highlights</h4>
+            <ul>
+              <li><strong>WCAG &amp; Lighthouse fixes</strong> (WebP, ARIA, contrast, semantic headings)</li>
+              <li><strong>Marketo, VWO &amp; Yoast SEO integrations</strong> powering forms, A/B testing &amp; indexing</li>
+              <li><strong>Deep debugging</strong> including Cloudflare @container &amp; WP 7.x iframe fixes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
     </div>
+
+
+
   </div>
 
 </div>
