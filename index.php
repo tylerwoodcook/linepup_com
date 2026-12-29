@@ -31,7 +31,7 @@ include('header.php');
     </svg>
 
     <div style="display: flex; flex-direction: column; gap: 24px; align-items: center; justify-content: center; text-align: center;">
-      <p style="max-width: 50ch;">My name's Tyler. Welcome! I'm a web developer from the East Coast of USA with over five years of professional experience. I love creating aesthetic and efficient UI/UX for websites and applications. I thrive on creativity and I love to learn new things.</p>
+      <p style="max-width: 50ch;">I'm Tyler, a Senior UI Developer on the East Coast who likes making the web look sharp and run fast. With 5+ years of experience owning high-traffic enterprise sites, I bridge design and engineering to build custom, accessible UIs that marketing teams actually enjoy using.</p>
       <div class="two-button-container">
         <a href="https://www.linkedin.com/in/twoodcook/" target="_blank" class="btn primary-black">Get in touch</a>
         <a href="#my-work" class="btn outline-black">View my work</a>
@@ -40,7 +40,7 @@ include('header.php');
   </div>
 
   <div class="section mt-80">
-    <h2 id="my-work" style="text-align: center;">My Work</h2>
+    <h2 id="my-work" style="text-align: center; margin-bottom: 48px;">My Work</h2>
 
 
 
@@ -54,6 +54,9 @@ include('header.php');
         <div class="card-inner">
 
           <div class="card-top">
+            <div class="card-tag">
+              <p>ARCHITECTURE &amp; SCALE</p>
+            </div>
             <div class="card-img">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
@@ -81,9 +84,6 @@ include('header.php');
                 <line x1="231" y1="119" x2="231" y2="141" />
                 <line x1="220" y1="130" x2="242" y2="130" />
               </svg>            </div>
-            <div class="card-tag">
-              <p>ARCHITECTURE &amp; SCALE</p>
-            </div>
           </div>
 
           <div class="card-body">
@@ -104,6 +104,9 @@ include('header.php');
         <div class="card-inner">
 
           <div class="card-top">
+            <div class="card-tag">
+              <p>COST SAVINGS &amp; AUTOMATION</p>
+            </div>
             <div class="card-img">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
@@ -119,7 +122,6 @@ include('header.php');
                 <!-- Automated Event Lifecycle / Cron Circle (Left) -->
                 <circle cx="96" cy="126" r="34" fill="#fff" fill-opacity="0.06" stroke-opacity="0.4" />
                 <path d="M96 106 L96 126 L110 134" stroke-opacity="0.85" />
-                <path d="M122 100 L128 106 L120 110" stroke-opacity="0.85" />
 
                 <!-- Status Pills / Taxonomy Nodes (Right) -->
                 <rect x="154" y="96" width="112" height="24" rx="12" fill="#fff" fill-opacity="0.12" />
@@ -129,9 +131,7 @@ include('header.php');
                 <rect x="154" y="132" width="112" height="24" rx="12" stroke-dasharray="5 5" stroke-opacity="0.7" />
                 <circle cx="170" cy="144" r="4" stroke-opacity="0.7" />
                 <line x1="182" y1="144" x2="236" y2="144" stroke-opacity="0.45" />
-              </svg>            </div>
-            <div class="card-tag">
-              <p>COST SAVINGS &amp; AUTOMATION</p>
+              </svg>
             </div>
           </div>
 
@@ -153,6 +153,9 @@ include('header.php');
         <div class="card-inner">
 
           <div class="card-top">
+            <div class="card-tag">
+              <p>MIGRATION &amp; GLOBAL SCALE</p>
+            </div>
             <div class="card-img">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
@@ -178,9 +181,7 @@ include('header.php');
 
                 <rect x="194" y="124" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.05" />
                 <line x1="208" y1="138" x2="238" y2="138" stroke-opacity="0.4" />
-              </svg>            </div>
-            <div class="card-tag">
-              <p>MIGRATION &amp; GLOBAL SCALE</p>
+              </svg>
             </div>
           </div>
 
@@ -202,6 +203,9 @@ include('header.php');
         <div class="card-inner">
 
           <div class="card-top">
+            <div class="card-tag">
+              <p>PERFORMANCE &amp; CRAFT</p>
+            </div>
             <div class="card-img">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
@@ -220,9 +224,7 @@ include('header.php');
                 <line x1="226" y1="94" x2="248" y2="94" stroke-opacity="0.55" />
                 <line x1="184" y1="124" x2="244" y2="124" stroke-opacity="0.4" />
                 <line x1="184" y1="136" x2="226" y2="136" stroke-opacity="0.3" />
-              </svg>            </div>
-            <div class="card-tag">
-              <p>PERFORMANCE &amp; CRAFT</p>
+              </svg>
             </div>
           </div>
 
