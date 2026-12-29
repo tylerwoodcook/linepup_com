@@ -1,26 +1,17 @@
-// NOTE ON THEME: In header.php, there is an inline script that looks at localstorage
+// NOTE ON THEME: In header.php, there is an inline script that looks at localStorage
 // and sets either .theme-light or .theme-dark on the <html> element
 
-function lightTheme() {
-    document.documentElement.classList.add("theme-light"); // add to html element
-    document.documentElement.classList.remove("theme-dark"); // remove from html element
+function toggleTheme() {
+  const html = document.documentElement;
+  const isDark = html.classList.contains("theme-dark");
 
-    // Save current mode in localStorage
-    if (document.documentElement.classList.contains("theme-dark")) {
-        localStorage.setItem("theme", "dark");
-    } else {
-        localStorage.setItem("theme", "light");
-    }
-}
-
-function darkTheme() {
-    document.documentElement.classList.add("theme-dark"); // add to html element
-    document.documentElement.classList.remove("theme-light"); // remove from html element
-
-    // Save current mode in localStorage
-    if (document.documentElement.classList.contains("theme-dark")) {
-        localStorage.setItem("theme", "dark");
-    } else {
-        localStorage.setItem("theme", "light");
-    }
+  if (isDark) {
+    html.classList.remove("theme-dark");
+    html.classList.add("theme-light");
+    localStorage.setItem("theme", "light");
+  } else {
+    html.classList.remove("theme-light");
+    html.classList.add("theme-dark");
+    localStorage.setItem("theme", "dark");
+  }
 }

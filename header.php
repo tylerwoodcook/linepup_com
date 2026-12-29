@@ -43,14 +43,20 @@
           </a>
       </div><!-- END header-title-container -->
       <div id="site-nav"">
-        <div><a class="nav-item" href="/">Home</a></div>
+        <!-- NAV ITEM GOES HERE -->
+        <!-- <div><a class="nav-item" href="/">Home</a></div> -->
+
         <div class="header-theme-container">
-          <div>
-            <a class="nav-item-theme-icon" onclick="lightTheme();" id="light-theme"><i class="fa-solid fa-sun"></i></a>
-          </div>
-          <div>
-            <a class="nav-item-theme-icon" onclick="darkTheme();" id="dark-theme"><i class="fa-solid fa-moon"></i></a>
-          </div>
+          <button
+            type="button"
+            class="nav-item-theme-icon"
+            id="theme-toggle"
+            onclick="toggleTheme();"
+            aria-label="Toggle dark mode"
+          >
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
         </div>
 
       </div> <!-- END site-nav -->
