@@ -846,11 +846,21 @@ svg#squiggle-underline path {
   gap: 32px;
   padding: 12px;
   border-radius: 4px;
+  @media (max-width: 600px) {
+    gap: 24px;
+  }
 }
 
 #block-cards .card-top {
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
+  gap: 24px;
+  padding: 24px 24px 0 24px;
+  @media (max-width: 600px) {
+    flex-direction: column-reverse;
+    padding: 16px 16px 0 16px;
+  }
 }
 
 #block-cards .card-tag {
@@ -859,6 +869,9 @@ svg#squiggle-underline path {
   border-radius: 8px;
   width: fit-content;
   height: fit-content;
+  @media (max-width: 600px) {
+    padding: 4px 16px;
+  }
 }
 
 #block-cards .card-tag p {
@@ -866,10 +879,23 @@ svg#squiggle-underline path {
   font-size: 14px;
   font-weight: bold;
   letter-spacing: 0.2px;
+  @media (max-width: 600px) {
+    font-size: 12px;
+  }
+}
+
+#block-cards .card-img svg {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
 }
 
 #block-cards .card-heading {
   padding: 0 24px;
+  @media (max-width: 600px) {
+    padding: 0 16px;
+  }
 }
 
 #block-cards .card-heading h3 {
@@ -881,6 +907,17 @@ svg#squiggle-underline path {
   background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent);
   border-radius: 8px;
   padding: 24px;
+  @media (max-width: 600px) {
+    padding: 16px;
+  }
+}
+
+#block-cards .card-body p,
+#block-cards .card-body li {
+  @media (max-width: 600px) {
+    font-size: 16px;
+    line-height: 1.5;
+  }
 }
 
 #block-cards .card-body ul li {

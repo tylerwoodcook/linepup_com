@@ -34,7 +34,7 @@ include('header.php');
   </div>
 
   <div class="section mt-64">
-    <h2>My Work</h2>
+    <h2 style="text-align: center;">My Work</h2>
 
 
 
@@ -49,7 +49,7 @@ include('header.php');
 
           <div class="card-top">
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
                 <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
 
@@ -74,8 +74,7 @@ include('header.php');
                 <rect x="196" y="94" width="70" height="72" rx="8" stroke-dasharray="6 6" stroke-opacity="0.8" />
                 <line x1="231" y1="119" x2="231" y2="141" />
                 <line x1="220" y1="130" x2="242" y2="130" />
-              </svg>
-            </div>
+              </svg>            </div>
             <div class="card-tag">
               <p>ARCHITECTURE &amp; SCALE</p>
             </div>
@@ -103,7 +102,7 @@ include('header.php');
 
           <div class="card-top">
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
                 <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
 
@@ -127,8 +126,7 @@ include('header.php');
                 <rect x="154" y="132" width="112" height="24" rx="12" stroke-dasharray="5 5" stroke-opacity="0.7" />
                 <circle cx="170" cy="144" r="4" stroke-opacity="0.7" />
                 <line x1="182" y1="144" x2="236" y2="144" stroke-opacity="0.45" />
-              </svg>
-            </div>
+              </svg>            </div>
             <div class="card-tag">
               <p>COST REDUCTION &amp; AUTOMATION</p>
             </div>
@@ -156,7 +154,7 @@ include('header.php');
 
           <div class="card-top">
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
                 <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
 
@@ -180,8 +178,7 @@ include('header.php');
 
                 <rect x="194" y="124" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.05" />
                 <line x1="208" y1="138" x2="238" y2="138" stroke-opacity="0.4" />
-              </svg>
-            </div>
+              </svg>            </div>
             <div class="card-tag">
               <p>MIGRATION &amp; GLOBAL SCALE</p>
             </div>
@@ -209,7 +206,7 @@ include('header.php');
 
           <div class="card-top">
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <!-- Outer frame -->
                 <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
 
@@ -226,8 +223,7 @@ include('header.php');
                 <line x1="226" y1="94" x2="248" y2="94" stroke-opacity="0.55" />
                 <line x1="184" y1="124" x2="244" y2="124" stroke-opacity="0.4" />
                 <line x1="184" y1="136" x2="226" y2="136" stroke-opacity="0.3" />
-              </svg>
-            </div>
+              </svg>            </div>
             <div class="card-tag">
               <p>PERFORMANCE &amp; CRAFT</p>
             </div>
@@ -243,7 +239,7 @@ include('header.php');
             <ul>
               <li><strong>WCAG &amp; Lighthouse fixes</strong> (WebP, ARIA, contrast, semantic headings)</li>
               <li><strong>Marketo, VWO &amp; Yoast SEO integrations</strong> powering forms, A/B testing &amp; indexing</li>
-              <li><strong>Deep debugging</strong> including Cloudflare @container &amp; WP 7.x iframe fixes</li>
+              <li><strong>Codebase modernization</strong> removing 5k+ lines of legacy templates &amp; standardizing CSS/SCSS</li> 
             </ul>
           </div>
         </div>
