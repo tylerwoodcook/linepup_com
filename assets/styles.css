@@ -1,6 +1,20 @@
 :root {
   /* VARIABLES */
-  --brand-red: #f5516f;
+  --brand-red: #ff577b;
+  --brand-red-mid: #c81e4b;
+  --brand-red-dark: #6b0f2a;
+
+  --brand-purple: #6d28d9;
+  --brand-purple-mid: #53159e;
+  --brand-purple-dark: #3b0764;
+
+  --brand-blue: #1d4ed8;
+  --brand-blue-mid: #1a3a96;
+  --brand-blue-dark: #172554;
+
+  --brand-teal: #06b6d4;
+  --brand-teal-mid: #0e7490;
+  --brand-teal-dark: #083344;
 
   --gray-dark: #222222;
   --gray-med: #353535;
@@ -8,7 +22,10 @@
   --gray-x-light: #f0f0f0;
   --white: #ffffff;
 
-  --card-back-gradient: linear-gradient(135deg, #432B85 0%, #f5516f 50%, #FF9E43 100%);
+  --card-back-gradient-red: linear-gradient(135deg, var(--brand-red) 0%, var(--brand-red-mid) 38%, var(--brand-red-dark) 100%);
+  --card-back-gradient-purple: linear-gradient(135deg, var(--brand-purple) 0%, var(--brand-purple-mid) 50%, var(--brand-purple-dark) 100%);
+  --card-back-gradient-blue: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-mid) 50%, var(--brand-blue-dark) 100%);
+  --card-back-gradient-teal: linear-gradient(135deg, var(--brand-teal) 0%, var(--brand-teal-mid) 35%, var(--brand-teal-dark) 100%);
 
   /* Dynamic variables - change with theme switch */
   --text-color: var(--gray-dark);
@@ -24,6 +41,8 @@
 
 html {
   scrollbar-gutter: stable both-edges;
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
 }
 
 body {
@@ -39,7 +58,6 @@ body {
   --text-color: var(--gray-dark);
   --squiggle-color: var(--gray-x-light);
   --post-container-shadow: 0 0 16px 0 rgba(00, 00, 00, 0.3);
-  --card-back-gradient: linear-gradient(135deg, #432B85 0%, #f5516f 50%, #FF9E43 100%);
 
   --ui-color-1: var(--white);
   --ui-color-2: var(--gray-x-light);
@@ -55,7 +73,6 @@ body {
   --text-color: var(--white);
   --squiggle-color: var(--gray-med);
   --post-container-shadow: 0 0 40 px 0 rgba(255, 255, 255, 0.1);
-  --card-back-gradient: linear-gradient(135deg, #b3621a 0%, #9e243c 50%, #24164a 100%);
 
   --ui-color-1: var(--gray-dark);
   --ui-color-2: var(--gray-med);
@@ -175,7 +192,7 @@ a:has(h6) {
 
   p,
   .p {
-    font-size: 18px;
+    font-size: 16px;
   }
 
   li {
@@ -192,16 +209,49 @@ hr {
 }
 
 .btn {
+  display: inline-block;
   padding: 12px 20px;
   font-family: "Google Sans", sans-serif;
-  background-color: var(--brand-red);
   color: #fff;
   cursor: pointer;
-  border: none;
   border-radius: 5px;
   font-size: 16px;
   font-weight: bold;
   transition: all 0.1s;
+  text-decoration: none;
+
+  &.primary-red {
+    background-color: var(--brand-red);
+    border: 2px solid var(--brand-red);
+    color: var(--white);
+  }
+  &.outline-red {
+    background-color: transparent;
+    border: 2px solid var(--brand-red);
+    color: var(--brand-red);
+  }
+  &.primary-black {
+    background-color: var(--ui-color-5);
+    border: 2px solid var(--ui-color-5);
+    color: var(--ui-color-1);
+  }
+  &.outline-black {
+    background-color: transparent;
+    border: 2px solid var(--ui-color-5);
+    color: var(--ui-color-5);
+  }
+}
+
+.two-button-container {
+  display: flex; 
+  flex-direction: row; 
+  gap: 16px; 
+  align-items: center; 
+  justify-content: center; 
+  text-align: center;
+  @media (max-width: 380px) {
+    flex-direction: column;
+  }
 }
 
 @media screen and (min-width: 768px) {
@@ -234,7 +284,7 @@ div.page-content {
 
 div.section {
   width: 100%;
-  max-width: 650px;
+  max-width: 1200px;
   z-index: 99999;
 }
 
@@ -409,9 +459,11 @@ div.section {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  align-items: center;
   border-top: 1px solid var(--ui-color-3);
   padding-top: 24px;
   margin-top: 24px;
+  margin-bottom: 24px;
   gap: 24px;
 }
 
@@ -447,6 +499,13 @@ div.section {
 }
 .mt-16 {
   margin-top: 16px;
+}
+
+.mb-24 {
+  margin-bottom: 24px;
+}
+.mt-24 {
+  margin-top: 24px;
 }
 
 .mb-32 {
@@ -822,19 +881,34 @@ svg#squiggle-underline path {
 /* ---------------------------- */
 
 #block-cards {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 24px;
   margin: 0;
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
 }
 
 #block-cards .card {
   background-color: var(--ui-color-2);
   border-radius: 16px;
-  background: var(--card-back-gradient);
+  background: var(--card-back-gradient-red);
   background-position: 50% 50%;
   box-shadow: var(--post-container-shadow);
   min-height: 400px;
+}
+#block-cards .card:nth-of-type(1) {
+  background: var(--card-back-gradient-red);
+}
+#block-cards .card:nth-of-type(2) {
+  background: var(--card-back-gradient-purple);
+}
+#block-cards .card:nth-of-type(3) {
+  background: var(--card-back-gradient-blue);
+}
+#block-cards .card:nth-of-type(4) {
+  background: var(--card-back-gradient-teal);
 }
 
 #block-cards .card-inner {
@@ -842,7 +916,7 @@ svg#squiggle-underline path {
   flex-direction: column;
   height: 100%;
   box-sizing: border-box;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 32px;
   padding: 12px;
   border-radius: 4px;
@@ -864,23 +938,27 @@ svg#squiggle-underline path {
 }
 
 #block-cards .card-tag {
-  background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent);
+  /* background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent); */
+  background-color: var(--white);
+  color: var(--gray-dark);
   padding: 8px 16px;
   border-radius: 8px;
   width: fit-content;
   height: fit-content;
   @media (max-width: 600px) {
-    padding: 4px 16px;
+    border-radius: 4px;
   }
 }
 
 #block-cards .card-tag p {
   margin: 0;
   font-size: 14px;
+  line-height: 1.5;
   font-weight: bold;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.1px;
   @media (max-width: 600px) {
     font-size: 12px;
+    line-height: 1;
   }
 }
 
@@ -891,20 +969,10 @@ svg#squiggle-underline path {
   height: auto;
 }
 
-#block-cards .card-heading {
-  padding: 0 24px;
-  @media (max-width: 600px) {
-    padding: 0 16px;
-  }
-}
-
-#block-cards .card-heading h3 {
-  color: #fff;
-  margin: 0;
-}
-
 #block-cards .card-body {
-  background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent);
+  /* background-color: color-mix(in srgb, var(--ui-color-1) 90%, transparent); */
+  background-color: transparent;
+  color: var(--white);
   border-radius: 8px;
   padding: 24px;
   @media (max-width: 600px) {

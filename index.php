@@ -21,7 +21,7 @@ include('header.php');
 
 <div id="home-page-content">
 
-  <div class="section">
+  <div class="section mb-80">
     <h1 style="text-align: center;">What's up, dog?</h1>
 
     <svg id="squiggle-underline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 861.29 140.13">
@@ -30,11 +30,17 @@ include('header.php');
       </g>
     </svg>
 
-    <p style="text-align: center;">My name's Tyler. Welcome! I'm a web developer from the East Coast of USA with over five years of professional experience. I love creating aesthetic and efficient UI/UX for websites and applications. I thrive on creativity and I love to learn new things.</p>
+    <div style="display: flex; flex-direction: column; gap: 24px; align-items: center; justify-content: center; text-align: center;">
+      <p style="max-width: 50ch;">My name's Tyler. Welcome! I'm a web developer from the East Coast of USA with over five years of professional experience. I love creating aesthetic and efficient UI/UX for websites and applications. I thrive on creativity and I love to learn new things.</p>
+      <div class="two-button-container">
+        <a href="https://www.linkedin.com/in/twoodcook/" target="_blank" class="btn primary-black">Get in touch</a>
+        <a href="#my-work" class="btn outline-black">View my work</a>
+      </div>
+    </div>
   </div>
 
-  <div class="section mt-64">
-    <h2 style="text-align: center;">My Work</h2>
+  <div class="section mt-80">
+    <h2 id="my-work" style="text-align: center;">My Work</h2>
 
 
 
@@ -80,11 +86,8 @@ include('header.php');
             </div>
           </div>
 
-          <div class="card-heading">
-            <h3 class="h2">Custom ACF Block System &amp; Enterprise Site Refreshes</h3>
-          </div>
           <div class="card-body">
-            <h3>Overview</h3>
+            <h3 class="h2">Custom ACF Block System &amp; Enterprise Site Refreshes</h3>
             <p>Built and maintained a custom enterprise WordPress theme for business.udemy.com (9.1M annual page views), giving non-technical marketing teams flexible page-building power without sacrificing code quality or visual consistency.</p>
             <h4 class="h3">Highlights</h4>
             <ul>
@@ -96,7 +99,7 @@ include('header.php');
         </div>
       </div>
 
-      <!-- Card 2: Cost Reduction & Automation -->
+      <!-- Card 2: Cost Savings & Automation -->
       <div class="card">
         <div class="card-inner">
 
@@ -128,15 +131,12 @@ include('header.php');
                 <line x1="182" y1="144" x2="236" y2="144" stroke-opacity="0.45" />
               </svg>            </div>
             <div class="card-tag">
-              <p>COST REDUCTION &amp; AUTOMATION</p>
+              <p>COST SAVINGS &amp; AUTOMATION</p>
             </div>
           </div>
 
-          <div class="card-heading">
-            <h3 class="h2">In-House Tooling &amp; Workflow Automation</h3>
-          </div>
           <div class="card-body">
-            <h3>Overview</h3>
+            <h3 class="h2">In-House Tooling &amp; Workflow Automation</h3>
             <p>Replaced recurring third-party SaaS costs and manual publishing tasks with custom WordPress tooling, giving internal teams granular control while eliminating busywork.</p>
             <h4 class="h3">Highlights</h4>
             <ul>
@@ -184,11 +184,8 @@ include('header.php');
             </div>
           </div>
 
-          <div class="card-heading">
-            <h3 class="h2">M&amp;A Platform Migration &amp; Global Localization</h3>
-          </div>
           <div class="card-body">
-            <h3>Overview</h3>
+            <h3 class="h2">M&amp;A Platform Migration &amp; Global Localization</h3>
             <p>Consolidated an acquired company's web ecosystem into the main WordPress platform and scaled multi-language UX internationally as one half of a two-person core team.</p>
             <h4 class="h3">Highlights</h4>
             <ul>
@@ -229,11 +226,8 @@ include('header.php');
             </div>
           </div>
 
-          <div class="card-heading">
-            <h3 class="h2">Performance, Technical SEO &amp; Conversion UX</h3>
-          </div>
           <div class="card-body">
-            <h3>Overview</h3>
+            <h3 class="h2">Performance, Technical SEO &amp; Conversion UX</h3>
             <p>Kept high-intent pages fast, accessible, and conversion-ready through Lighthouse remediation, marketing-tech integrations, and deep front-end debugging across the stack.</p>
             <h4 class="h3">Highlights</h4>
             <ul>

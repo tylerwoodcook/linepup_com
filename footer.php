@@ -1,8 +1,6 @@
 <div id="global-footer" class="section">
   <div>
-    <p>
-      <a style="color: #fff;" href="https://www.linkedin.com/in/twoodcook/" target="_blank">Get in touch</a>
-    </p>
+    <a class="btn primary-black" href="https://www.linkedin.com/in/twoodcook/" target="_blank">Get in touch</a>
   </div>
   <div style="display: flex; flex-direction: row; gap: 16px;">
     <div><a target="_blank" href="https://www.linkedin.com/in/twoodcook/"><i class="footer-social-icon fa-brands fa-linkedin"></i></a></div>
