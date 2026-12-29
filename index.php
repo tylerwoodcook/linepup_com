@@ -22,7 +22,7 @@ include('header.php');
 <div id="home-page-content">
 
   <div class="section mb-80">
-    <h1 style="text-align: center;">What's up, dog?</h1>
+    <h1>What's up, dog?</h1>
 
     <svg id="squiggle-underline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 861.29 140.13">
       <g id="Layer_1-2">

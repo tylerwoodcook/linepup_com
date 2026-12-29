@@ -429,28 +429,6 @@ div.section {
   }
 }
 
-.anchor-link-offset {
-  display: block;
-  position: relative;
-  top: -40px;
-  visibility: hidden;
-}
-
-/* POST CONTAINER */
-.post-container {
-  background-color: var(--ui-color-2);
-  box-shadow: var(--post-container-shadow);
-  padding: 40px;
-  border-radius: 16px;
-  margin-bottom: 64px;
-}
-
-@media screen and (max-width: 600px) {
-  .post-container {
-    padding: 24px;
-  }
-}
-
 /* ---------------------- */
 /* ------- FOOTER ------- */
 /* ---------------------- */
@@ -557,30 +535,6 @@ div.section {
   margin-top: 80px;
 }
 
-.skill-container {
-  display: flex;
-  align-items: center;
-  border: 1px solid var(--brand-red);
-  border-radius: 6px;
-}
-
-.skill-icon {
-  background-color: var(--brand-red);
-  font-size: 19px;
-  color: #fff;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 64px;
-  height: 100%;
-}
-
-.skill-text {
-  font-size: 19px;
-  padding: 16px;
-  flex: 1;
-}
-
 .col-1 {
   display: grid;
   width: 100%;
@@ -616,6 +570,7 @@ svg.squiggle-background path {
 
 #home-page-content h1 {
   margin-bottom: 0;
+  text-align: center;
 }
 
 #home-page-content svg#squiggle-underline {
@@ -674,206 +629,6 @@ svg.squiggle-background path {
     margin-right: -20%;
     top: 12%;
   }
-}
-
-/* -------------------------------------- */
-/* ------ MUSIC PAGE (DEPRICATED) ------- */
-/* -------------------------------------- */
-
-.music-background {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 0;
-}
-
-.music-background svg#squiggle-01 {
-  position: absolute;
-  top: 55%;
-  transform: rotate(10deg);
-  overflow: visible;
-  margin: 0 -10%;
-}
-
-.music-background svg#squiggle-02 {
-  position: absolute;
-  top: 20%;
-  transform: rotate(0deg);
-  overflow: visible;
-  margin: 0 -10%;
-}
-
-@media screen and (min-width: 1921px) {
-  .music-background svg#squiggle-01 {
-    top: 45%;
-  }
-
-  .music-background svg#squiggle-02 {
-    display: none;
-  }
-}
-
-.music-background svg#squiggle-01 path {
-  stroke-width: 20px;
-}
-
-.music-background svg#squiggle-02 path {
-  stroke-width: 30px;
-}
-
-@media screen and (max-width: 600px) {
-  .music-background svg#squiggle-01 {
-    margin: 0 -70%;
-  }
-
-  .music-background svg#squiggle-02 {
-    margin-right: -20%;
-    top: 12%;
-  }
-}
-
-svg#squiggle-underline {
-  height: auto;
-  width: 100%;
-  max-width: 250px;
-  margin: 24px 0;
-  opacity: 0.9;
-}
-
-svg#squiggle-underline path {
-  stroke: var(--text-color);
-}
-
-.download-audio {
-  display: flex;
-  width: 50px;
-  height: 50px;
-  background-color: var(--brand-red);
-  border-radius: 32px;
-  align-items: center;
-  justify-content: center;
-}
-
-a:has(.download-audio) {
-  text-decoration: none;
-}
-
-/* Audio Player HTML */
-audio::-webkit-media-controls-panel {
-  background-color: var(--brand-red);
-}
-
-audio::-webkit-media-controls-play-button {
-  background-color: #fff;
-  border-radius: 50%;
-}
-
-audio::-webkit-media-controls-current-time-display {
-  color: #fff;
-}
-
-audio::-webkit-media-controls-time-remaining-display {
-  color: #fff;
-}
-
-audio::-webkit-media-controls-mute-button {
-  background-color: #fff;
-  border-radius: 64px;
-}
-
-/* 
-audio::-webkit-media-controls-volume-slider
-audio::-webkit-media-controls-volume-slider-container
-audio::-webkit-media-controls-timeline-container
-audio::-webkit-media-controls-timeline
-audio::-webkit-media-controls-seek-back-button
-audio::-webkit-media-controls-seek-forward-button
-audio::-webkit-media-controls-fullscreen-button
-audio::-webkit-media-controls-rewind-button
-audio::-webkit-media-controls-return-to-realtime-button
-audio::-webkit-media-controls-toggle-closed-captions-button 
-*/
-
-/* --------------------------------------------- */
-/* ------ WEB PROJECTS PAGE (DEPRICATED) ------- */
-/* --------------------------------------------- */
-
-.projects-background {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 0;
-}
-
-.projects-background svg#squiggle-01 {
-  position: absolute;
-  top: 55%;
-  transform: rotate(10deg);
-  overflow: visible;
-  margin: 0 -10%;
-}
-
-.projects-background svg#squiggle-02 {
-  position: absolute;
-  top: 20%;
-  transform: rotate(0deg);
-  overflow: visible;
-  margin: 0 -10%;
-}
-
-@media screen and (min-width: 1921px) {
-  .projects-background svg#squiggle-01 {
-    top: 45%;
-  }
-
-  .projects-background svg#squiggle-02 {
-    display: none;
-  }
-}
-
-.projects-background svg#squiggle-01 path {
-  stroke-width: 20px;
-}
-
-.projects-background svg#squiggle-02 path {
-  stroke-width: 30px;
-}
-
-@media screen and (max-width: 600px) {
-  .projects-background svg#squiggle-01 {
-    margin: 0 -70%;
-  }
-
-  .projects-background svg#squiggle-02 {
-    margin-right: -20%;
-    top: 12%;
-  }
-}
-
-svg#squiggle-underline {
-  height: auto;
-  width: 100%;
-  max-width: 280px;
-  margin: 24px 0;
-  opacity: 0.9;
-}
-
-svg#squiggle-underline path {
-  stroke: var(--text-color);
-}
-
-
-.web-project-screenshot {
-  margin-bottom: 40px;
-}
-
-.web-project-screenshot img {
-  display: block;
-  width: 100%;
-  border-radius: 7px;
-  transition: all 0.2s;
 }
 
 /* ---------------------------- */
