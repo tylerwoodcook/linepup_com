@@ -300,7 +300,8 @@ div.page-content {
   position: relative;
 }
 
-div.section {
+div.section,
+section.section {
   width: 100%;
   max-width: 1200px;
   z-index: 99999;
@@ -797,4 +798,32 @@ svg.squiggle-background path {
 #block-cards .card-body ul li {
   font-size: 16px;
   margin: 0 0 8px 0;
+}
+
+/* ---------------------------- */
+/* ------ BLOCK - CHIPS ------- */
+/* ---------------------------- */
+
+#block-chips {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--ui-color-3);
+      background: rgba(0, 0, 0, 0.03);
+      margin-bottom: 0; /* overrides your global li margin */
+    }
+  }
 }
