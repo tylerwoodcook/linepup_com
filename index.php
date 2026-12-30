@@ -21,7 +21,7 @@ include('header.php');
 
 <div id="home-page-content">
 
-  <div class="section mb-80">
+  <section id="hero" class="section mb-80">
     <h1>What's up, dog?</h1>
 
     <svg id="squiggle-underline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 861.29 140.13">
@@ -37,17 +37,29 @@ include('header.php');
         <a href="#my-work" class="btn outline-black">View my work</a>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="section mt-80">
-    <h2 id="my-work" style="text-align: center; margin-bottom: 48px;">My Work</h2>
+  <section id="core-stack-tools" class="section mt-40 mb-40">
+    <h2 style="text-align: center; margin-bottom: 48px;">Core Stack &amp; Tools</h2>
+    <div id="block-chips">
+      <ul class="chips">
+        <li>PHP</li>
+        <li>JavaScript</li>
+        <li>HTML &amp; CSS/SCSS</li>
+        <li>WordPress &amp; ACF</li>
+        <li>WP-CLI</li>
+        <li>Git &amp; GitHub</li>
+        <li>Claude Code</li>
+        <li>VS Code</li>
+        <li>Local by WP Engine</li>
+      </ul>
+    </div>
+  </section>
 
+  <section id="my-work" class="section mt-80">
+    <h2 style="text-align: center; margin-bottom: 48px;">My Work</h2>
 
-
-
-
-
-<div id="block-cards">
+    <div id="block-cards">
 
       <!-- Card 1: Architecture & Scale -->
       <div class="card">
@@ -58,32 +70,26 @@ include('header.php');
               <p>ARCHITECTURE &amp; SCALE</p>
             </div>
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <!-- Outer frame -->
-                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
+              <svg class="card-svg" viewBox="0 0 184 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Left hand-drawn content block -->
+                <path d="M5,12 C24,10 40,11 50,13 C52,24 51,43 50,57 C38,59 22,58 7,56 C4,43 5,22 5,12 Z" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.08" />
+                <path d="M14,24 C23,23 31,23 40,24" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M14,36 C21,35 28,35 36,36" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M14,46 C19,45 25,45 31,46" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
 
-                <!-- Top Hero / Header Block -->
-                <rect x="34" y="34" width="232" height="44" rx="8" fill="#fff" fill-opacity="0.12" />
-                <line x1="50" y1="56" x2="145" y2="56" stroke-opacity="0.6" />
-                <line x1="160" y1="56" x2="210" y2="56" stroke-opacity="0.3" />
-                <circle cx="244" cy="56" r="5" fill="#fff" stroke="none" />
+                <!-- Middle stacked hand-drawn blocks -->
+                <path d="M64,6 C82,5 101,4 118,7 C119,16 119,23 118,30 C99,32 82,31 65,29 C63,22 63,14 64,6 Z" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.08" />
+                <path d="M74,17 C85,16 96,16 106,17" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
 
-                <!-- Left Content Block -->
-                <rect x="34" y="94" width="70" height="72" rx="8" fill="#fff" fill-opacity="0.06" />
-                <line x1="48" y1="118" x2="88" y2="118" stroke-opacity="0.5" />
-                <line x1="48" y1="132" x2="76" y2="132" stroke-opacity="0.5" />
-                <line x1="48" y1="146" x2="66" y2="146" stroke-opacity="0.35" />
+                <path d="M64,38 C82,37 101,36 118,39 C119,48 119,55 118,62 C99,64 82,63 65,61 C63,54 63,46 64,38 Z" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.08" />
+                <path d="M74,49 C85,48 96,48 106,49" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
 
-                <!-- Center Content Block -->
-                <rect x="115" y="94" width="70" height="72" rx="8" fill="#fff" fill-opacity="0.06" />
-                <rect x="129" y="108" width="42" height="22" rx="4" fill="#fff" fill-opacity="0.1" stroke="none" />
-                <line x1="129" y1="144" x2="165" y2="144" stroke-opacity="0.5" />
-
-                <!-- Right Dashed "Add Reusable Block" Slot -->
-                <rect x="196" y="94" width="70" height="72" rx="8" stroke-dasharray="6 6" stroke-opacity="0.8" />
-                <line x1="231" y1="119" x2="231" y2="141" />
-                <line x1="220" y1="130" x2="242" y2="130" />
-              </svg>            </div>
+                <!-- Right hand-drawn dashed block with '+' -->
+                <path d="M132,12 C151,10 167,11 177,13 C179,24 178,43 177,57 C165,59 149,58 134,56 C131,43 132,22 132,12 Z" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+                <path d="M155,24 C155,33 156,41 155,48" stroke="#fff" stroke-width="3.2" stroke-linecap="round" />
+                <path d="M143,36 C151,36 159,36 167,36" stroke="#fff" stroke-width="3.2" stroke-linecap="round" />
+              </svg>
+            </div>
           </div>
 
           <div class="card-body">
@@ -108,29 +114,17 @@ include('header.php');
               <p>COST SAVINGS &amp; AUTOMATION</p>
             </div>
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <!-- Outer frame -->
-                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
-
-                <!-- Promo Bar Banner at top -->
-                <rect x="34" y="34" width="232" height="32" rx="8" fill="#fff" fill-opacity="0.16" />
-                <line x1="50" y1="50" x2="185" y2="50" stroke-opacity="0.7" />
-                <!-- Dismiss X icon -->
-                <line x1="242" y1="45" x2="252" y2="55" stroke-opacity="0.8" />
-                <line x1="252" y1="45" x2="242" y2="55" stroke-opacity="0.8" />
-
-                <!-- Automated Event Lifecycle / Cron Circle (Left) -->
-                <circle cx="96" cy="126" r="34" fill="#fff" fill-opacity="0.06" stroke-opacity="0.4" />
-                <path d="M96 106 L96 126 L110 134" stroke-opacity="0.85" />
-
-                <!-- Status Pills / Taxonomy Nodes (Right) -->
-                <rect x="154" y="96" width="112" height="24" rx="12" fill="#fff" fill-opacity="0.12" />
-                <circle cx="170" cy="108" r="4" fill="#fff" stroke="none" />
-                <line x1="182" y1="108" x2="244" y2="108" stroke-opacity="0.6" />
-
-                <rect x="154" y="132" width="112" height="24" rx="12" stroke-dasharray="5 5" stroke-opacity="0.7" />
-                <circle cx="170" cy="144" r="4" stroke-opacity="0.7" />
-                <line x1="182" y1="144" x2="236" y2="144" stroke-opacity="0.45" />
+              <svg class="card-svg" viewBox="0 0 184 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Organic gear / automation -->
+                <path d="M35,14 L39,14 L41,20 C44,21 47,22 49,24 L55,21 L59,25 L56,31 C58,33 59,36 59,39 L65,41 L65,46 L59,48 C58,51 57,54 55,56 L58,62 L54,65 L48,62 C46,64 43,65 40,65 L38,70 L33,70 L31,64 C28,63 25,62 23,60 L17,63 L13,59 L16,53 C14,51 13,48 13,45 L7,43 L7,38 L13,36 C14,33 15,30 17,28 L14,22 L18,18 L24,21 C26,19 29,18 32,18 Z" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.08" transform="translate(0,-6)" />
+                <circle cx="36" cy="36" r="10" stroke="#fff" stroke-width="2.8" fill="none" />
+                <!-- Sweeping arrow to promo bar -->
+                <path d="M76,36 C85,32 94,33 102,36" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+                <path d="M96,30 C98,32 101,34 103,36 C100,38 97,40 95,42" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                <!-- Hand-drawn promo banner -->
+                <path d="M114,22 C136,20 158,20 178,22 C180,31 180,41 178,50 C158,52 136,52 114,50 C112,41 112,31 114,22 Z" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.1" />
+                <path d="M124,36 C137,35 150,35 160,36" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M166,32 L172,38 M172,32 L166,38" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
               </svg>
             </div>
           </div>
@@ -157,30 +151,23 @@ include('header.php');
               <p>MIGRATION &amp; GLOBAL SCALE</p>
             </div>
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <!-- Outer frame -->
-                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
-
-                <!-- Stylized Globe / Localization Node (Left) -->
-                <circle cx="96" cy="100" r="42" fill="#fff" fill-opacity="0.08" />
-                <ellipse cx="96" cy="100" rx="18" ry="42" stroke-opacity="0.6" />
-                <line x1="54" y1="100" x2="138" y2="100" stroke-opacity="0.5" />
-                <line x1="62" y1="78" x2="130" y2="78" stroke-opacity="0.35" />
-                <line x1="62" y1="122" x2="130" y2="122" stroke-opacity="0.35" />
-
-                <!-- Migration Flow Arrow -->
-                <line x1="150" y1="100" x2="180" y2="100" stroke-dasharray="4 4" stroke-opacity="0.8" />
-                <polyline points="172 92 180 100 172 108" stroke-opacity="0.9" />
-
-                <!-- Localized / Migrated Site Cards (Right) -->
-                <rect x="194" y="48" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.14" />
-                <line x1="208" y1="62" x2="250" y2="62" stroke-opacity="0.65" />
-
-                <rect x="194" y="86" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.09" />
-                <line x1="208" y1="100" x2="244" y2="100" stroke-opacity="0.55" />
-
-                <rect x="194" y="124" width="70" height="28" rx="6" fill="#fff" fill-opacity="0.05" />
-                <line x1="208" y1="138" x2="238" y2="138" stroke-opacity="0.4" />
+              <svg class="card-svg" viewBox="0 0 184 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Hand-drawn globe -->
+                <path d="M35,6 C52,5 66,19 66,36 C66,53 52,66, 35,66 C18,66, 4,52, 4,36 C4,19, 18,5 35,6 Z" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.08" />
+                <path d="M5,25 C16,21 34,22 51,23 C58,23 63,24 65,25" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M5,47 C16,49 34,50 51,49 C58,49 63,48 65,47" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M35,6 C21,21 19,51 35,66" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M35,6 C49,21 51,51 35,66" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+                <!-- Organic sweeping curved arrow -->
+                <path d="M80,36 C91,31 103,32 113,36" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+                <path d="M106,29 C108,31 112,34 114,36 C111,38 107,41 105,43" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                <!-- Stacked hand-drawn localized documents -->
+                <path d="M128,4 C146,3 164,3 178,5 C180,10 180,15 178,18 C164,20 146,20 128,18 C126,14 126,8 128,4 Z" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.1" />
+                <path d="M138,11 C149,10 160,10 170,11" stroke="#fff" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M128,26 C146,25 164,25 178,27 C180,32 180,37 178,40 C164,42 146,42 128,40 C126,36 126,30 128,26 Z" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.1" />
+                <path d="M138,33 C149,32 160,32 170,33" stroke="#fff" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M128,48 C146,47 164,47 178,49 C180,54 180,59 178,62 C164,64 146,64 128,62 C126,58 126,52 128,48 Z" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.1" />
+                <path d="M138,55 C149,54 160,54 170,55" stroke="#fff" stroke-width="2.2" stroke-linecap="round" />
               </svg>
             </div>
           </div>
@@ -207,23 +194,22 @@ include('header.php');
               <p>PERFORMANCE &amp; CRAFT</p>
             </div>
             <div class="card-img">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="14.5 14.5 271 171" width="300" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <!-- Outer frame -->
-                <rect x="16" y="16" width="268" height="168" rx="16" stroke-opacity="0.25" />
-
-                <!-- Speed / Lighthouse Gauge Arc (Left) -->
-                <path d="M58 134 A46 46 0 1 1 138 134" stroke-opacity="0.3" />
-                <path d="M58 134 A46 46 0 0 1 128 84" stroke-opacity="0.9" />
-                <line x1="98" y1="126" x2="122" y2="96" stroke-opacity="0.95" />
-                <circle cx="98" cy="126" r="5" fill="#fff" stroke="none" />
-
-                <!-- Code / Technical Craft Lines (Right) -->
-                <rect x="168" y="48" width="96" height="104" rx="10" fill="#fff" fill-opacity="0.06" />
-                <polyline points="190 82 180 94 190 106" stroke-opacity="0.85" />
-                <polyline points="204 82 214 94 204 106" stroke-opacity="0.85" />
-                <line x1="226" y1="94" x2="248" y2="94" stroke-opacity="0.55" />
-                <line x1="184" y1="124" x2="244" y2="124" stroke-opacity="0.4" />
-                <line x1="184" y1="136" x2="226" y2="136" stroke-opacity="0.3" />
+              <svg class="card-svg" viewBox="0 0 184 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Hand-drawn speedometer gauge -->
+                <path d="M4,58 C6,38 19,19 39,18 C59,17 73,36 75,58" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+                <path d="M13,38 L18,42 M39,24 L39,30 M65,38 L60,42" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M39,56 L58,30" stroke="#fff" stroke-width="3.2" stroke-linecap="round" />
+                <path d="M39,56 C41,56 42,57 41,59 C40,61 38,60 37,58 C37,56 38,55 39,56" stroke="#fff" stroke-width="2.8" fill="#fff" />
+                <!-- Wavy baseline -->
+                <path d="M2,62 C23,61 46,61 74,62" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
+                <!-- Hand-drawn code card -->
+                <path d="M99,6 C124,4 152,4 176,6 C179,16 179,50 176,64 C152,66 124,66 99,64 C96,50 96,16 99,6 Z" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#fff" fill-opacity="0.08" />
+                <path d="M121,20 L111,28 L121,36" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M140,16 L133,40" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M149,20 L159,28 L149,36" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                <!-- Code lines underneath -->
+                <path d="M110,48 C126,47 142,47 158,48" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M110,56 C121,55 132,55 143,56" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
               </svg>
             </div>
           </div>
@@ -235,7 +221,7 @@ include('header.php');
             <ul>
               <li><strong>WCAG &amp; Lighthouse fixes</strong> (WebP, ARIA, contrast, semantic headings)</li>
               <li><strong>Marketo, VWO &amp; Yoast SEO integrations</strong> powering forms, A/B testing &amp; indexing</li>
-              <li><strong>Codebase modernization</strong> removing 5k+ lines of legacy templates &amp; standardizing CSS/SCSS</li> 
+              <li><strong>Codebase modernization</strong> removing 5k+ lines of legacy templates &amp; standardizing CSS/SCSS</li>
             </ul>
           </div>
         </div>
@@ -243,9 +229,7 @@ include('header.php');
 
     </div>
 
-
-
-  </div>
+  </section>
 
 </div>
 
